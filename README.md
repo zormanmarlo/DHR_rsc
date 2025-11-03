@@ -1,1 +1,10 @@
-# DHR_rsc
+# Elucidating molecular level interfacial interactions between a de novo protein and nucleated
+calcite with solid state NMR
+Emily G. S. Close, Andrew S. Lipton, Marlo Zorman, Harley Pyles, Ying Chen, Hoang
+Trinh, Garry W, Buchko, Chun-Long Chen, Christopher J. Mundy, David Baker, Wendy J.
+Shaw
+
+Biomineralization is the process by which organisms use biomolecules to produce hierarchically structured organic-inorganic composites.  Using biology as inspiration, a protein construct (FD31) was previously designed to accelerate formation of nano-calcite with an unconventional {110} face. To understand the molecular interactions essential for protein aided calcite nucleation, solid-state nuclear magnetic resonance (ssNMR) spectroscopy was used in this work to characterize the FD31-calcite interface at the atomic level. Glutamic acid side chains modeled to interact directly with calcium ions on the surface were found to have dynamics on the sub-millisecond timescale, indicating possible interactions between the protein and surface waters that were not included in the original model. Dipolar ssNMR recoupling techniques also showed that the protein backbone is ~2 Å closer to the surface than in the original docked model. Refined molecular simulations done in the presence of explicit waters resulted in the protein backbone closer to the surface than in the original docked structure, providing better agreement with experiment  and highlighting the important role played by water in FD31-calcite interactions. These studies provide the first experimental evidence to confirm that FD31 interactions with calcite are localized to the surface of the protein designed to serve as a template, but indicate a more dynamic binding and closer binding mode between FD31 and the nucleated surface than proposed in the original model. In all, this enhanced molecular insight into the FD31-calcite interface has advanced our fundamental understanding of the atomic interactions at the organic-inorganic interface and will aid in the design of biological templates for the nucleation of inorganic crystals.
+
+## Description
+Files and scripts needed to replicate simulation and analyses in (DOI: ADD DOI WHEN AVAILABLE). Simulations were run with GROMACS and analysis utilizes MDAnalysis, Matplotlib, and NumPy.
