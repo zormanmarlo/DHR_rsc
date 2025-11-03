@@ -1,0 +1,125 @@
+# This file was created Mon Apr  4 16:56:56 2022
+# Created by:
+#                      :-) GROMACS - gmx sigeps, 2020.5 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /Users/mdog/research/calcarb/calcarb/jobs/C110_water_modff/charmm36_shen_mod.ff
+# Command line:
+#   gmx sigeps -c6 -0.0056
+# gmx sigeps is part of G R O M A C S:
+#
+# Getting the Right Output Means no Artefacts in Calculating Stuff
+#
+@    title "Potential"
+@    xaxis  label "r (nm)"
+@    yaxis  label "E (kJ/mol)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Lennard-Jones"
+@ s1 legend "Buckingham"
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
+       nan         nan         nan
